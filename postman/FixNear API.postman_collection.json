@@ -1,0 +1,40 @@
+{
+  "info": {
+    "_postman_id": "d30f49a7-32bf-4a46-861c-69b649f3e7d5",
+    "name": "FixNear API",
+    "description": "Basic health checks for the FixNear Express backend and PostgreSQL connection.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Backend health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "health"]
+        }
+      }
+    },
+    {
+      "name": "Database connection health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/db/health",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "db", "health"]
+        }
+      }
+    }
+  ]
+}
